@@ -1,1 +1,4 @@
-Welcome to the oss-repo-template wiki!
+This is the wiki page for the lab repository.
+### Lab 03: Project ideas
+I'm interested in working on a video game or a game engine. I've found an open source game engine on GitHub called [Godot](https://godotengine.org/), and an RCOS project called [Open_IO](https://github.com/gibboa/open_io). Godot has a large community, with users that request features and bug fixes. In comparison, Open_IO is a much smaller project, but that also means that it has greater room for growth. Open_IO uses languages and tools I'm not familiar with, however, while Godot uses C.\
+While game engine projects are interesting, I would also like to find a good open source video game. If I work on a game engine, I want to make the product easy to use and accessible to new users. If I work on a video game, I want it to be fun and unique.
